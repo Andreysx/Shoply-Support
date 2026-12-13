@@ -7,6 +7,7 @@ from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_core.chat_history import InMemoryChatMessageHistory
 from langchain_core.runnables.history import RunnableWithMessageHistory
 from langchain_openai import ChatOpenAI
+
 # Создаём класс для CLI-бота
 class cli_bot():
     def __init__(self, model_name, system_prompt="Ты полезный ассистент."):

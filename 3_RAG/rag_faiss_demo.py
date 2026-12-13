@@ -72,7 +72,7 @@ print(f"Было документов: {len(all_docs)}, стало фрагме�
 #Создание модели эмбеддингов, локальная модель для создания векторов с HugginFace
 embed_model = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
 
-#  Создание векторного хранилища из  чанков FAISS (Facebook AI Similarity Search),  указав модель эмбедингов
+#  Создание векторного хранилища из  чанков ,  указав модель эмбедингов
 vector_store = FAISS.from_documents(splitted_docs, embed_model)
 vector_store.save_local("index/my_faiss_index")
 
